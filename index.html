@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Requerimientos de contenido — Páginas web | LA REAL × Barba Roja</title>
+
+<meta property="og:title" content="Lo que necesitamos de ustedes — Páginas web">
+<meta property="og:description" content="Checklist de contenido por marca para construir las páginas de Barba Roja y MAESTRE.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0D1B2A;
+    --navy-2:#13283D;
+    --cream:#F5F0EB;
+    --paper:#FFFFFF;
+    --ink:#1A1A1A;
+    --muted:#6B7280;
+    --green:#16A34A;
+    --green-soft:#DCFCE7;
+    --line:rgba(13,27,42,.10);
+    --br:#B23A2E;     /* acento Barba Roja */
+    --mae:#1E9BF0;    /* acento MAESTRE */
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:920px;margin:0 auto;padding:0 26px}
+  .tag{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+
+  /* ===== HEADER ===== */
+  .head{background:var(--navy);color:#fff;padding:60px 0 54px;position:relative;overflow:hidden}
+  .head::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 30%,rgba(22,163,74,.10),transparent 60%);pointer-events:none}
+  .head .wrap{position:relative;z-index:2}
+  .brand-row{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:2px;color:#94A3B8;margin-bottom:30px}
+  .brand-mark{font-weight:900;letter-spacing:3px;color:#fff}
+  .head .tag{color:#4ADE80}
+  .head h1{font-size:clamp(30px,5vw,46px);font-weight:900;letter-spacing:-1.5px;line-height:1.06;margin:14px 0 16px}
+  .head p{color:#CBD5E1;font-size:17px;max-width:600px}
+  .legend{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    padding:10px 16px;border-radius:50px;font-size:13px;color:#E2E8F0}
+  .legend .b{width:18px;height:18px;border:2px solid #4ADE80;border-radius:5px;flex:none}
+
+  /* ===== BRAND SECTION ===== */
+  .brand-sec{padding:56px 0 10px}
+  .brand-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+  .chip{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none;
+    font-weight:900;color:#fff;font-size:18px}
+  .brand-head h2{font-size:30px;font-weight:900;letter-spacing:-1px;color:var(--navy);line-height:1}
+  .brand-head .sub{font-size:13.5px;color:var(--muted);font-weight:600}
+  .counter{margin-left:auto;font-size:13px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);
+    border-radius:50px;padding:7px 15px}
+  .counter b{color:var(--green)}
+  .context{background:#fff;border-left:3px solid var(--mae);border-radius:8px;padding:16px 20px;margin:18px 0 6px;font-size:14.5px;color:#374151}
+  .context.br{border-left-color:var(--br)}
+  .context b{color:var(--navy)}
+
+  /* groups */
+  .group{margin-top:26px}
+  .group-title{font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:12px;
+    display:flex;align-items:center;gap:10px}
+  .group-title::before{content:'';width:22px;height:2px;background:var(--green);border-radius:2px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+
+  /* check item */
+  .check-item{display:flex;gap:14px;align-items:flex-start;padding:15px 20px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .15s ease}
+  .check-item:last-child{border-bottom:none}
+  .check-item:hover{background:#FAFAF8}
+  .check-item input{position:absolute;opacity:0;width:0;height:0}
+  .box{width:22px;height:22px;border:2px solid #C7CDD4;border-radius:6px;flex:none;margin-top:1px;position:relative;transition:all .18s ease}
+  .box::after{content:'';position:absolute;left:6px;top:2px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);transition:transform .18s ease}
+  .check-item input:checked ~ .box{background:var(--green);border-color:var(--green)}
+  .check-item input:checked ~ .box::after{transform:rotate(45deg) scale(1)}
+  .txt{font-size:15.5px;color:var(--ink);transition:color .18s ease}
+  .txt strong{font-weight:700}
+  .txt em{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:3px;font-weight:500}
+  .check-item input:checked ~ .txt{color:#9AA0A8;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.25)}
+  .check-item input:checked ~ .txt em{text-decoration:none}
+  .check-item input:focus-visible ~ .box{outline:2px solid var(--navy);outline-offset:2px}
+
+  /* nota futuro */
+  .future{background:#FBF7EF;border:1px dashed #D9CFBE;border-radius:12px;padding:16px 20px;margin-top:14px;font-size:14px;color:#6B5B43}
+  .future b{color:var(--navy)}
+
+  /* ===== CIERRE ===== */
+  .close-sec{background:var(--navy);color:#fff;margin-top:60px;padding:54px 0;position:relative;overflow:hidden}
+  .close-sec::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 30%,rgba(22,163,74,.10),transparent 55%)}
+  .close-sec .wrap{position:relative;z-index:2}
+  .close-sec .tag{color:#4ADE80}
+  .close-sec h3{font-size:26px;font-weight:900;letter-spacing:-.5px;margin:12px 0 14px}
+  .steps{display:grid;gap:10px;margin-top:8px}
+  .step{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:#CBD5E1}
+  .step b{color:#fff;font-weight:700}
+  .step .n{flex:none;width:26px;height:26px;border-radius:7px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);
+    display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#4ADE80}
+  .note-box{background:rgba(74,222,128,.10);border:1px solid rgba(74,222,128,.25);border-radius:14px;padding:18px 20px;margin-top:30px}
+  .note-box b{color:#4ADE80}
+  .note-box p{font-size:14.5px;color:#E2E8F0}
+  .foot{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    font-size:12px;letter-spacing:1px;color:#64748B;text-transform:uppercase}
+
+  @media (max-width:560px){
+    .wrap{padding:0 18px}
+    .brand-head h2{font-size:24px}
+    .counter{margin-left:0;order:3;flex-basis:100%}
+    .check-item{padding:14px 16px}
+    .txt{font-size:15px}
+  }
+  @media print{
+    body{background:#fff}
+    .head,.close-sec{background:#fff;color:#000}
+    .head h1,.brand-head h2,.close-sec h3{color:#000}
+    .head p,.step,.note-box p{color:#333}
+    .head .tag,.close-sec .tag{color:var(--green)}
+    .card{box-shadow:none}
+    .legend,.head::before,.close-sec::before{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="head">
+  <div class="wrap">
+    <div class="brand-row"><span class="brand-mark">LA&nbsp;REAL</span><span>× &nbsp;BARBA ROJA</span></div>
+    <span class="tag">Requerimientos de contenido · Páginas web</span>
+    <h1>Lo que necesitamos de ustedes</h1>
+    <p>Para construir bien las dos páginas necesitamos que nos pasen lo siguiente. Está organizado por marca — pueden ir marcando cada punto a medida que lo reúnen. La idea es que todo venga de su lado para que quede 100% alineado con cada marca; donde haga falta, los apoyamos.</p>
+    <div class="legend"><span class="b"></span> Marca cada punto a medida que lo tengan listo</div>
+  </div>
+</header>
+
+<!-- ===== BARBA ROJA ===== -->
+<section class="brand-sec" id="barbaroja">
+  <div class="wrap">
+    <div class="brand-head">
+      <span class="chip" style="background:var(--br)">BR</span>
+      <div>
+        <h2>Barba Roja</h2>
+        <div class="sub">Barbería · Sitio informativo + agendamiento</div>
+      </div>
+      <span class="counter" data-for="barbaroja"><b>0</b> / 0 listos</span>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Identidad de marca</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Logo en alta resolución</strong><em>Versión principal y versión clara/oscura si las tienen.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Paleta de colores oficial</strong> (códigos exactos)<em>Para “vestir” el sitio con la identidad de Barba Roja.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Tipografías de la marca</strong><em>O nos confirman si seguimos con las que les mostramos.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Manual de marca, si existe</span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Textos</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Historia / “Quiénes somos”</strong><em>Desde lo que los inspira y motiva: por qué existe la barbería y por qué existen los productos (Man Care). Si quieren, lo redactamos con ustedes.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Texto corto para el banner principal</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Texto breve para la sección de productos (“complementa tu rutina de cuidado…”)</span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Barberos</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Foto de cada barbero</strong><em>Idealmente con la silla y un mismo estilo/fondo. Si tienen fotos buenas, nosotros las mejoramos (fondo e iluminación con IA).</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Nombre, especialidad y sede de cada barbero</span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Servicios y sedes</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Listado de servicios con precios</strong> (y duración si aplica)</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Fotos de cada sede</strong> — San Lucas y Llano Grande<em>Interior y/o fachada.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Dirección exacta y horarios de cada sede</span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Enlaces y agendamiento</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Links directos de Planning por sede</strong><em>El de San Lucas y el de Llano Grande. Pondremos un botón “Agendar” por sede que lleve directo a cada uno.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">¿Planning tiene API?<em>Lo verificamos nosotros; si necesitamos algo de su lado, les avisamos. Si la hay, integramos el agendamiento dentro de la web.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Reseñas de Google</strong><em>Confírmennos el perfil/enlace para traer las reseñas (o cuáles quieren destacar).</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Link a la tienda de productos (Man Care)<em>Para el botón “conoce nuestros productos”.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Usuario de Instagram para conectar el feed</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Confirmar dominio</strong> (barberiabarbarroja…) y accesos para publicar</span></label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAESTRE ===== -->
+<section class="brand-sec" id="maestre">
+  <div class="wrap">
+    <div class="brand-head">
+      <span class="chip" style="background:var(--mae)">M</span>
+      <div>
+        <h2>MAESTRE</h2>
+        <div class="sub">Línea profesional para barberos · Landing de confianza</div>
+      </div>
+      <span class="counter" data-for="maestre"><b>0</b> / 0 listos</span>
+    </div>
+
+    <div class="context">
+      <b>Enfoque de esta página:</b> generar confianza y que la marca se vea robusta y premium. Está dirigida al barbero. Por ahora <b>no es para venta individual</b> (sin botón de WhatsApp): el llamado a la acción va al Instagram / catálogo.
+    </div>
+
+    <div class="group">
+      <div class="group-title">Identidad de marca</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Logo en alta resolución</strong> (el de los empaques)</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Colores oficiales (códigos) y tipografías<em>O nos confirman la dirección negro/azul y las que propusimos.</em></span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Información de cada producto — Shave Gel · After Shave · Cera Clásica</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Composición / ingredientes</strong> de cada producto</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Presentación y tamaño (ml)</strong> + referencia de tamaño real<em>Una foto con la mano o con medidas (tipo plano del producto), para no equivocarnos con la escala de cada empaque.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Modo de uso / cómo se aplica</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Beneficios principales de cada uno</span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Fotos</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt"><strong>Una buena foto base de cada producto</strong> (de su sesión)<em>Las fotos adicionales y ambientadas las generamos nosotros — eso no lo tienen que pasar.</em></span></label>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-title">Confianza y llamado a la acción</div>
+      <div class="card">
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Testimonios de barberos, si ya tienen alguno real<em>Si todavía no, lo simulamos por ahora y luego lo cambiamos por reales.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Usuario de Instagram de MAESTRE</span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">Definir el llamado a la acción<em>Ej.: “Conoce nuestro catálogo” o “Lista de precios”. Sin WhatsApp.</em></span></label>
+        <label class="check-item"><input type="checkbox"><span class="box"></span><span class="txt">¿Incluimos precios al por mayor? Si sí, pásennos la lista</span></label>
+      </div>
+    </div>
+
+    <div class="future">
+      <b>Lo dejamos listo para el futuro (apagado por ahora):</b> una sección “Dónde encontrarnos / distribuidores” para cuando MAESTRE ya esté en puntos de venta. No necesitan pasarnos nada de esto todavía.
+    </div>
+  </div>
+</section>
+
+<!-- ===== CIERRE ===== -->
+<section class="close-sec">
+  <div class="wrap">
+    <span class="tag">Cómo seguimos</span>
+    <h3>El proceso, en orden</h3>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><span>Nos devuelven la información (<b>con 2–3 días basta</b>).</span></div>
+      <div class="step"><span class="n">2</span><span>Les confirmamos la <b>fecha de entrega</b> de las dos páginas.</span></div>
+      <div class="step"><span class="n">3</span><span>Les pasamos un <b>link para revisar</b> y dejar comentarios.</span></div>
+      <div class="step"><span class="n">4</span><span>Hacemos ajustes y entregamos la <b>versión final</b>.</span></div>
+    </div>
+    <div class="note-box">
+      <p><b>Lo único que NO necesitan pasarnos:</b> las fotos adicionales y ambientadas de MAESTRE — esas las generamos nosotros. Solo necesitamos una buena foto base de cada producto (con la mano o medidas para la escala). Las fotos pásennoslas en la mejor calidad posible; de optimizarlas para que el sitio cargue rápido nos encargamos nosotros.</p>
+    </div>
+    <div class="foot">
+      <span>LA REAL × Barba Roja</span>
+      <span>Requerimientos de contenido · Páginas web</span>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.documentElement.classList.remove('no-js');
+  const STORAGE_KEY='barbaroja-maestre-checklist-v1';
+  const boxes=document.querySelectorAll('.check-item input');
+
+  // ID estable por checkbox (índice fijo según el orden del documento)
+  boxes.forEach((i,idx)=>i.dataset.key='item-'+idx);
+
+  function save(){
+    const state={};
+    boxes.forEach(i=>{ if(i.checked) state[i.dataset.key]=true; });
+    try{ localStorage.setItem(STORAGE_KEY,JSON.stringify(state)); }catch(e){}
+  }
+  function load(){
+    let state={};
+    try{ state=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')||{}; }catch(e){}
+    boxes.forEach(i=>{ i.checked=!!state[i.dataset.key]; });
+  }
+  function refresh(){
+    document.querySelectorAll('.brand-sec').forEach(sec=>{
+      const items=sec.querySelectorAll('.check-item input');
+      const done=sec.querySelectorAll('.check-item input:checked').length;
+      const c=sec.querySelector('.counter');
+      if(c){ c.querySelector('b').textContent=done; c.innerHTML='<b>'+done+'</b> / '+items.length+' listos'; }
+    });
+  }
+  boxes.forEach(i=>i.addEventListener('change',()=>{ save(); refresh(); }));
+  load();
+  refresh();
+</script>
+</body>
+</html>
